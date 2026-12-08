@@ -122,6 +122,7 @@
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/tejeswari30/leetcode/tree/master/0021-merge-two-sorted-lists) |
+| [0050-powx-n](https://github.com/tejeswari30/leetcode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/tejeswari30/leetcode/tree/master/0206-reverse-linked-list) |
 ## Matrix
 |  |
@@ -132,4 +133,8 @@
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/tejeswari30/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
+## Math
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/tejeswari30/leetcode/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
