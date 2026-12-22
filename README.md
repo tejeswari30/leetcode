@@ -32,6 +32,7 @@
 | [0641-design-circular-deque](https://github.com/tejeswari30/leetcode/tree/master/0641-design-circular-deque) |
 | [0739-daily-temperatures](https://github.com/tejeswari30/leetcode/tree/master/0739-daily-temperatures) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/tejeswari30/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/tejeswari30/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/tejeswari30/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/tejeswari30/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/tejeswari30/leetcode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
@@ -75,6 +76,7 @@
 | [0641-design-circular-deque](https://github.com/tejeswari30/leetcode/tree/master/0641-design-circular-deque) |
 | [0649-dota2-senate](https://github.com/tejeswari30/leetcode/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/tejeswari30/leetcode/tree/master/0933-number-of-recent-calls) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/tejeswari30/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/tejeswari30/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 ## Data Stream
 |  |
@@ -83,6 +85,7 @@
 ## Simulation
 |  |
 | ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/tejeswari30/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/tejeswari30/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 ## Greedy
 |  |
@@ -124,6 +127,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/tejeswari30/leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/tejeswari30/leetcode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/tejeswari30/leetcode/tree/master/0206-reverse-linked-list) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/tejeswari30/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Matrix
 |  |
 | ------- |
@@ -137,4 +141,5 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/tejeswari30/leetcode/tree/master/0050-powx-n) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/tejeswari30/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 <!---LeetCode Topics End-->
